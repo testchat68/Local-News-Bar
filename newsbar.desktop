@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Новини
+Name[en]=News Bar
+Comment=Общи новини, технологии и ИТ, звезди и клюки
+Comment[en]=General news, tech and IT, celebrity gossip
+Exec=python3 /home/user/newsbar.py
+#Icon=applications-internet
+Icon=/home/user/newsbar.svg
+Terminal=false
+Categories=Utility;Network;News;
+StartupNotify=true
